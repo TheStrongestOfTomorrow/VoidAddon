@@ -1,0 +1,28 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "void:recipe_void_hoe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "VV ",
+      " S ",
+      " S "
+    ],
+    "key": {
+      "V": {
+        "item": "void:void_ingot"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "void:void_hoe",
+      "count": 1
+    }
+  }
+}

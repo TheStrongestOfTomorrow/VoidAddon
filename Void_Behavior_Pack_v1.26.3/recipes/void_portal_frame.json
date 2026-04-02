@@ -1,0 +1,28 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "void:recipe_void_portal_frame"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "V V",
+      "VIV",
+      "VVV"
+    ],
+    "key": {
+      "V": {
+        "item": "void:void_block"
+      },
+      "I": {
+        "item": "void:void_ingot"
+      }
+    },
+    "result": {
+      "item": "void:void_portal_frame",
+      "count": 4
+    }
+  }
+}

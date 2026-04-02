@@ -1,0 +1,28 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "void:recipe_void_shield"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "VDV",
+      "VVV",
+      " V "
+    ],
+    "key": {
+      "V": {
+        "item": "void:void_ingot"
+      },
+      "D": {
+        "item": "void:void_dust"
+      }
+    },
+    "result": {
+      "item": "void:void_shield",
+      "count": 1
+    }
+  }
+}

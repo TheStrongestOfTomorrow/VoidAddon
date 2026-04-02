@@ -1,0 +1,8 @@
+# Built files (textures, mcaddon packages)
+*.mcaddon
+*.mcpack
+Void_Behavior_Pack/pack_icon.png
+Void_Resource_Pack/pack_icon.png
+Void_Behavior_Pack_v1.26.3/pack_icon.png
+Void_Resource_Pack_v1.26.3/pack_icon.png
+*.png

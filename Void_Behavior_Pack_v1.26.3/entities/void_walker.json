@@ -1,0 +1,86 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "void:void_walker",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false,
+      "menu_category": {
+        "category": "entity"
+      }
+    },
+    "components": {
+      "minecraft:health": {
+        "value": 80,
+        "max": 80
+      },
+      "minecraft:attack": {
+        "damage": 12
+      },
+      "minecraft:knockback_resistance": {
+        "value": 0.8
+      },
+      "minecraft:movement": {
+        "value": 0.5
+      },
+      "minecraft:follow_range": {
+        "value": 64,
+        "max": 64
+      },
+      "minecraft:behavior.nearest_attackable_target": {
+        "priority": 0,
+        "reselect_targets": true,
+        "must_see": true,
+        "within_radius": 64,
+        "target_type": {
+          "filters": {
+            "test": "is_family",
+            "subject": "other",
+            "value": "player"
+          },
+          "max_dist": 64
+        }
+      },
+      "minecraft:behavior.melee_attack": {
+        "priority": 1,
+        "speed_multiplier": 1.4
+      },
+      "minecraft:behavior.random_stroll": {
+        "priority": 5,
+        "speed_multiplier": 0.6
+      },
+      "minecraft:behavior.hurt_by_target": {
+        "priority": 2
+      },
+      "minecraft:behavior.float": {
+        "priority": 10
+      },
+      "minecraft:type_family": {
+        "family": [
+          "void",
+          "monster",
+          "undead"
+        ]
+      },
+      "minecraft:physics": {
+        "has_gravity": true,
+        "has_collision": true
+      },
+      "minecraft:scale": {
+        "value": 1.5
+      },
+      "minecraft:experience_reward": {
+        "on_death": "query.last_hit_by_player ? 25 : 0"
+      },
+      "minecraft:loot": "loot_tables/void_walker_loot.json",
+      "minecraft:breathable": {
+        "total_supply": 15,
+        "suffocate_time": 0
+      },
+      "minecraft:despawn": {
+        "despawn_from_distance": {}
+      }
+    }
+  }
+}

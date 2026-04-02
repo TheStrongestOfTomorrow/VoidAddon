@@ -1,0 +1,31 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "void:recipe_void_furnace"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "III",
+      "IBI",
+      " D "
+    ],
+    "key": {
+      "I": {
+        "item": "void:void_ingot"
+      },
+      "B": {
+        "item": "minecraft:furnace"
+      },
+      "D": {
+        "item": "void:void_dust"
+      }
+    },
+    "result": {
+      "item": "void:void_furnace",
+      "count": 1
+    }
+  }
+}

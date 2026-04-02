@@ -1,0 +1,1 @@
+{"format_version":"1.21.50","minecraft:recipe_shaped":{"description":{"identifier":"void:recipe_dragon_void_helmet"},"tags":["crafting_table"],"pattern":["SIS","SIS"],"key":{"S":{"item":"void:dragons_scale"},"I":{"item":"void:void_helmet"}},"result":{"item":"void:dragon_void_helmet","count":1}}}

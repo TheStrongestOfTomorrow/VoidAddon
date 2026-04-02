@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:block": {
+    "description": {
+      "identifier": "void:void_rift",
+      "menu_category": {
+        "category": "none"
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": -1
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 18000000
+      },
+      "minecraft:light_emission": 15,
+      "minecraft:light_dampening": 0,
+      "minecraft:map_color": "#0D001A",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "void_rift",
+          "render_method": "blend"
+        }
+      },
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:tick_world_based": {
+        "random_tick": true
+      }
+    }
+  }
+}

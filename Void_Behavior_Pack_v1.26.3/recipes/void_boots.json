@@ -1,0 +1,24 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "void:recipe_void_boots"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "V V",
+      "V V"
+    ],
+    "key": {
+      "V": {
+        "item": "void:void_ingot"
+      }
+    },
+    "result": {
+      "item": "void:void_boots",
+      "count": 1
+    }
+  }
+}

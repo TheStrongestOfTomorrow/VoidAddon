@@ -1,0 +1,14 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "void:recipe_smelt_void_ore"
+    },
+    "tags": [
+      "furnace",
+      "smoker"
+    ],
+    "input": "void:void_ore",
+    "output": "void:void_ingot"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:biome": {
+    "description": {
+      "identifier": "void:void_wastelands",
+      "name": "Void Wastelands"
+    },
+    "components": {
+      "minecraft:climate": {
+        "downfall": 0.0,
+        "snow_accumulation": [ 0.0, 0.0 ],
+        "temperature": 0.5
+      },
+      "minecraft:overworld_height": {
+        "noise_params": [
+          {
+            "min": -64,
+            "max": 320,
+            "noise_type": "fixed"
+          }
+        ]
+      },
+      "minecraft:surface_parameters": {
+        "top_material": "void:void_stone",
+        "mid_material": "void:void_stone",
+        "bottom_material": "minecraft:bedrock",
+        "sea_floor_material": "minecraft:bedrock",
+        "foundation_material": "minecraft:deepslate",
+        "sea_material": "minecraft:air"
+      },
+      "minecraft:multi_noise": {
+        "temperature_noise": [ 0.0, 0.5 ],
+        "continentalness_noise": [ 1.0, 1.0 ],
+        "erosion_noise": [ 0.0, 0.0 ],
+        "weirdness_noise": [ 0.0, 0.0 ],
+        "depth_noise": [ 0.0, 0.0 ]
+      },
+      "minecraft:tags": {
+        "tags": [
+          "void",
+          "monster"
+        ]
+      }
+    }
+  }
+}
