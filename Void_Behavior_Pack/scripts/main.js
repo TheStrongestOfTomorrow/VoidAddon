@@ -164,6 +164,69 @@ function handlePortalActivation(player, block) {
 }
 
 // ============================================================
+//  DIRECT TELEPORT via Void Igniter (no portal needed)
+//  Right-click any block with Igniter = instant teleport to/from Void
+// ============================================================
+
+function handleDirectTeleport(player) {
+    try {
+        const equipment = player.getComponent(EntityComponentTypes.Equippable);
+        if (!equipment) return;
+        const mainhand = equipment.getEquipment(EquipmentSlot.Mainhand);
+        if (!mainhand || mainhand.typeId !== "void:void_igniter") return;
+
+        const data = getPlayerData(player.id);
+
+        if (player.dimension.id === "void:void_dimension") {
+            // Teleport back to overworld
+            try {
+                const overworld = world.getDimension("overworld");
+                let spawnPos = data.overworldSpawnPos;
+                if (!spawnPos) {
+                    spawnPos = {
+                        x: Math.floor(player.getSpawnPoint()?.x ?? 0),
+                        y: Math.floor(player.getSpawnPoint()?.y ?? 100),
+                        z: Math.floor(player.getSpawnPoint()?.z ?? 0)
+                    };
+                }
+                if (spawnPos.y < 1) spawnPos.y = 100;
+
+                player.teleport(
+                    { x: spawnPos.x + 0.5, y: spawnPos.y + 0.5, z: spawnPos.z + 0.5 },
+                    { dimension: overworld }
+                );
+                player.sendMessage("§5§lYou have returned from the Void!");
+                data.fromOverworld = false;
+            } catch (e) {
+                player.sendMessage("§cFailed to return from the Void.");
+            }
+        } else {
+            // Teleport to Void Dimension
+            try {
+                const voidDim = world.getDimension("void:void_dimension");
+                const playerLoc = player.location;
+
+                // Save position for return
+                data.overworldSpawnPos = {
+                    x: Math.floor(playerLoc.x),
+                    y: Math.floor(playerLoc.y),
+                    z: Math.floor(playerLoc.z)
+                };
+                data.fromOverworld = true;
+
+                player.teleport(
+                    { x: 0.5, y: 100.5, z: 0.5 },
+                    { dimension: voidDim }
+                );
+                player.sendMessage("§5§lYou have entered the Void Dimension!");
+            } catch (e) {
+                player.sendMessage("§cFailed to enter the Void Dimension. Is the dimension loaded?");
+            }
+        }
+    } catch (e) {}
+}
+
+// ============================================================
 //  FIX 2 & FEATURE 5: PORTAL TELEPORTATION
 //  Walking into void_portal_block teleports to void dimension.
 //  Standing in portal for 3 seconds in void dimension teleports back.
@@ -1139,18 +1202,23 @@ try {
         } catch (e) {}
     });
 
-    // Block interact (Altar activation + Portal Frame activation)
+    // Block interact (Altar activation + Portal Frame activation + Direct teleport)
     world.afterEvents.playerInteractWithBlock.subscribe((event) => {
         try {
             // Altar activation
             if (event.block.typeId === "void:void_dragon_altar") {
                 handleAltarActivation(event.player, event.block);
+                return;
             }
 
-            // FIX 1: Portal activation with Void Igniter on Portal Frame
+            // Portal activation with Void Igniter on Portal Frame
             if (event.block.typeId === "void:void_portal_frame") {
                 handlePortalActivation(event.player, event.block);
+                return;
             }
+
+            // Direct teleport: Igniter on any other block = teleport to/from Void
+            handleDirectTeleport(event.player);
         } catch (e) {}
     });
 
