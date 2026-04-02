@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://minecraft.wiki/w/Missing_textures_and_models",
+    "name": "Missing textures and models - Minecraft Wiki",
+    "snippet": "The missing texture is a dynamic placeholder texture used by Minecraft for handling cases where a suitable texture cannot be found.",
+    "host_name": "minecraft.wiki",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://wiki.bedrock.dev/items/troubleshooting-items",
+    "name": "Troubleshooting Items - Bedrock Wiki",
+    "snippet": "Missing Textures ​. Navigate to your item_texture.json file. Ensure that it is properly named, and in the correct folder. Some examples of ... Missing: 1.21 | Show results with: 1.21",
+    "host_name": "wiki.bedrock.dev",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=MHsE9vbBKeM",
+    "name": "HELP! My Resource Packs Disappeared - Minecraft Bedrock 1.21",
+    "snippet": "Did you lose all your resource packs when you updated to Minecraft Bedrock 1.21.120? With this update, Minecraft changed where your files ... Missing: wiki. item items textures",
+    "host_name": "www.youtube.com",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://wiki.bedrock.dev/guide/format-version",
+    "name": "Format Versions - Bedrock Wiki",
+    "snippet": "Format versions exist to version the Add-on system, and allow Minecraft to introduce new features into the add-on system, without breaking old Add-ons. Missing: missing | Show results with: missing",
+    "host_name": "wiki.bedrock.dev",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.reddit.com/r/Minecraft/comments/1ojxb65/broken_missing_textures_in_minecraft_bedrock",
+    "name": "Broken, missing textures in Minecraft Bedrock Edition with Add-ons",
+    "snippet": "Hi, since this new update xx.120 i have a lot of problems with textures. I completely reinstalled the game few times on different drives and ... Missing: wiki. item",
+    "host_name": "www.reddit.com",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://www.minecraft.net/zh-hant/article/minecraft-26-0-bedrock-changelog",
+    "name": "Minecraft: Bedrock Edition 26.0 Changelog",
+    "snippet": "Feb 10, 2026 — Items . The item component minecraft :damage now supports values between 0 and 32767 (MCPE-180073). JSON Schema. Fixed an issue where generated ...",
+    "host_name": "www.minecraft.net",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://learn.microsoft.com/fr-be/minecraft/creator/reference/content/itemreference/examples/itemcomponents/minecraft_icon?view=minecraft-bedrock-stable",
+    "name": "Items Documentation - minecraft:icon",
+    "snippet": "Mar 5, 2026 — The icon textures are the keys from the resource_pack/ textures / item_texture . json ' texture_data ' object associated with the texture file.",
+    "host_name": "learn.microsoft.com",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.minecraft.net/en-us/article/minecraft-26-10-bedrock-changelog",
+    "name": "Minecraft 26.10 Bedrock Changelog",
+    "snippet": "7 days ago — Fixed rotation issue for blocks in item frames that use \" minecraft :geometry.full_block\" for Json \" format_version \" >= 1.26 .0 (MCPE-234715).",
+    "host_name": "www.minecraft.net",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://github.com/Blockception/Minecraft-bedrock-json-schemas/blob/main/behavior/items/items.json",
+    "name": "Minecraft-bedrock-json-schemas/behavior/items",
+    "snippet": "Determines which category this block/ item will be placed under in the inventory and crafting table container screens.",
+    "host_name": "github.com",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://wiki.bedrock.dev/concepts/texture-atlases",
+    "name": "Texture Atlases - Bedrock Wiki",
+    "snippet": "Contains item textures , including equipment slot placeholders, trimmed armor and the shield texture . Textures can be added to this atlas via the item_texture .",
+    "host_name": "wiki.bedrock.dev",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.reddit.com/r/BedrockAddons/comments/o19wou/can_i_have_a_little_help_im_having_trouble_with",
+    "name": "Can I have a little help? I'm having trouble with something.",
+    "snippet": "If your item is showing up in the game, but with the wrong texture or name/hover text, the wiki will help you with tweaking item_texture . json and the .lang ...",
+    "host_name": "www.reddit.com",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.minecraft.net/it-it/article/minecraft-26-0-bedrock-changelog",
+    "name": "Minecraft: Bedrock Edition 26.0 Changelog",
+    "snippet": "Items . The item component minecraft :damage now supports values between 0 and 32767 (MCPE-180073). JSON Schema. Fixed an issue where generated JSON Schemas ...",
+    "host_name": "www.minecraft.net",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/minecraft/creator/reference/content/itemreference/examples/itemcomponents/minecraft_icon?view=minecraft-bedrock-stable",
+    "name": "Items Documentation - minecraft:icon",
+    "snippet": "This map contains the different textures that can be used for the item's icon . Default will contain the actual icon texture . Armor trim textures and palettes ...",
+    "host_name": "learn.microsoft.com",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://wiki.bedrock.dev/items/items-intro",
+    "name": "Intro to Items | Bedrock Wiki",
+    "snippet": "Minecraft Bedrock allows us to add custom items into our world with various vanilla-like properties. This tutorial will cover how to create basic items .",
+    "host_name": "wiki.bedrock.dev",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://learn.microsoft.com/sr-latn-rs/minecraft/creator/reference/content/itemreference/examples/itemcomponents/minecraft_icon?view=minecraft-bedrock-experimental",
+    "name": "Items Documentation - minecraft:icon",
+    "snippet": "Mar 5, 2026 — The icon textures are the keys from the resource_pack/ textures / item_texture . json 'texture_data' object associated with the texture file.",
+    "host_name": "learn.microsoft.com",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]

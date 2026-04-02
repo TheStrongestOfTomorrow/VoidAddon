@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Error List  \nWarning  \nMissing dependency with ID 'd4e5f6a7-b8c9-0123-defa-234567890123' and version '1.0.0'.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774975141,
+  "id": "20260401003858217e86fb75084c6f",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "20260401003858217e86fb75084c6f",
+  "usage": {
+    "completion_tokens": 49,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1376,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 1425
+  }
+}

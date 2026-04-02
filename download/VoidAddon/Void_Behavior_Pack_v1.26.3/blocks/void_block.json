@@ -1,0 +1,30 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:block": {
+    "description": {
+      "identifier": "void:void_block",
+      "menu_category": {
+        "category": "construction",
+        "group": "itemGroup.name.ingot"
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 15
+      },
+      "minecraft:loot": "loot_tables/void_block_loot.json",
+      "minecraft:light_emission": 5,
+      "minecraft:map_color": "#2D004F",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "void_block",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:geometry": "minecraft:geometry.full_block"
+    }
+  }
+}

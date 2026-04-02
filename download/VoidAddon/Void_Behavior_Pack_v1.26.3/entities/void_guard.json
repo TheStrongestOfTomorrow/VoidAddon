@@ -1,0 +1,136 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "void:void_guard",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false,
+      "menu_category": {
+        "category": "entity"
+      }
+    },
+    "components": {
+      "minecraft:health": {
+        "value": 40,
+        "max": 40
+      },
+      "minecraft:attack": {
+        "damage": 7
+      },
+      "minecraft:knockback_resistance": {
+        "value": 0.5
+      },
+      "minecraft:movement": {
+        "value": 0.35
+      },
+      "minecraft:follow_range": {
+        "value": 32,
+        "max": 32
+      },
+      "minecraft:behavior.nearest_attackable_target": {
+        "priority": 0,
+        "must_see": true,
+        "within_radius": 32,
+        "target_type": {
+          "filters": {
+            "any_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "monster"
+              },
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "hostile"
+              }
+            ]
+          },
+          "max_dist": 32
+        }
+      },
+      "minecraft:behavior.melee_attack": {
+        "priority": 1,
+        "speed_multiplier": 1.2
+      },
+      "minecraft:behavior.follow_owner": {
+        "priority": 2,
+        "speed_multiplier": 1.0,
+        "start_distance": 5,
+        "stop_distance": 2,
+        "can_teleport": true
+      },
+      "minecraft:behavior.hurt_by_target": {
+        "priority": 3
+      },
+      "minecraft:behavior.float": {
+        "priority": 10
+      },
+      "minecraft:behavior.look_at_player": {
+        "priority": 4,
+        "look_distance": 8
+      },
+      "minecraft:behavior.random_stroll": {
+        "priority": 5,
+        "speed_multiplier": 0.6
+      },
+      "minecraft:type_family": {
+        "family": [
+          "void",
+          "passive",
+          "tameable"
+        ]
+      },
+      "minecraft:tameable": {
+        "probability": 1.0,
+        "tame_items": "void:dragons_heart",
+        "tame_event": {
+          "event": "minecraft:entity_tamed"
+        }
+      },
+      "minecraft:owner_aware": {},
+      "minecraft:experience_reward": {
+        "on_death": "query.last_hit_by_player ? 5 : 0"
+      },
+      "minecraft:physics": {
+        "has_gravity": true,
+        "has_collision": true
+      },
+      "minecraft:scale": {
+        "value": 1.2
+      },
+      "minecraft:breathable": {
+        "total_supply": 15,
+        "suffocate_time": 0
+      },
+      "minecraft:despawn": {
+        "despawn_from_distance": {}
+      }
+    },
+    "events": {
+      "minecraft:entity_born": {
+        "add": {
+          "component_groups": [
+            "void:visual_effects"
+          ]
+        }
+      },
+      "minecraft:entity_tamed": {
+        "add": {
+          "component_groups": [
+            "void:tamed"
+          ]
+        }
+      }
+    },
+    "component_groups": {
+      "void:visual_effects": {
+        "minecraft:is_hidden_when_invisible": true
+      },
+      "void:tamed": {
+        "minecraft:marker": false
+      }
+    }
+  }
+}

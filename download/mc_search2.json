@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://www.minecraft.net/ko-kr/article/-minecraft-1-21-40-bedrock-changelog",
+    "name": "Minecraft 1.21.40 Bedrock Changelog",
+    "snippet": "Today marks the launch of our third game drop: Bundles of Bravery! Featuring space-saving bundles and the hardest Survival mode out there (Hardcore mode!)",
+    "host_name": "www.minecraft.net",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=tUg_6R5a1Pk",
+    "name": "How to Make Your Own Custom Dimension in Minecraft 1.21-1.21.10",
+    "snippet": "... Dimension Template Datapack (1.21.4 and up): https://www.planetminecraft.com/data-pack/talon-s-dimension-template/ For 1.21.3 and earlier ... Missing: format_version behavior 2025",
+    "host_name": "www.youtube.com",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://learn.microsoft.com/ja-jp/minecraft/creator/documents/addons/custompacksettings?view=minecraft-bedrock-stable",
+    "name": "Create a Pack With Custom Settings - Microsoft Learn",
+    "snippet": "The pack settings capability for behavior packs is still experimental and subject to change, as of Minecraft preview versions 1.21.110. It ... Missing: addon | Show results with: addon",
+    "host_name": "learn.microsoft.com",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://feedback.minecraft.net/hc/en-us/articles/41446685014669-Minecraft-Bedrock-Edition-1-21-130-Mounts-of-Mayhem",
+    "name": "Minecraft: Bedrock Edition 1.21.130 - Mounts of Mayhem",
+    "snippet": "Editor will attempt to load jigsaw files from Behavior Packs if they do not conflict with an existing Jigsaw collection name; Fixed a bug ...",
+    "host_name": "feedback.minecraft.net",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://apps.apple.com/kr/app/addons-maker-for-minecraft/id1208925143?l=en-GB",
+    "name": "Addons Maker for Minecraft - App Store - Apple",
+    "snippet": "Free · iOS MAM AddOn Maker and Creator for Minecraft Pe is a user-friendly toolbox with an optimized interface that helps players create their own add-ons while ...",
+    "host_name": "apps.apple.com",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://mcpedl.com/multidimension-addon",
+    "name": "MULTIDIMENSIONS v2025 (new deep-dark dimension added)",
+    "snippet": "All dimensions have ores, food sources, mobs, bosses, dungeons, caves, foliage, structures, etc... All unique to their respective realms.",
+    "host_name": "mcpedl.com",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.curseforge.com/minecraft-bedrock/addons/multidimension-addon/files/all",
+    "name": "Multidimensions - Files - Minecraft Bedrock Addons - CurseForge",
+    "snippet": "An addon that adds new dimensions. Download Multidimensions by rocketwayav57, with over 5.8K+ downloads on CurseForge.",
+    "host_name": "www.curseforge.com",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=bpWY0KB6onI",
+    "name": "How to Make Custom Dimensions in Minecraft 1.21.4 - YouTube",
+    "snippet": "How to Make Custom Dimensions in Minecraft 1.21.4 | Minecraft Data Pack Tutorial. 9.4K views · 1 year ago ...more ... Missing: format_version behavior 2025",
+    "host_name": "www.youtube.com",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.minecraft.net/en-us/article/minecraft-1-21-90-bedrock-changelog",
+    "name": "Minecraft 1.21.90 Bedrock Changelog",
+    "snippet": "Custom components v2 is available in JSON versions 1.21.90 and higher ... { \"format_version\": \"1.21.80\", \"minecraft:block\": { \"description ...",
+    "host_name": "www.minecraft.net",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=19LSgsAyrwc",
+    "name": "Minecraft Bedrock Edition Addon Custom Dimension | IDEA - YouTube",
+    "snippet": "Minecraft Bedrock Edition Custom Dimension this video is about how I can add a custom dimensions feel to the game using addons tell me what ... Missing: format_version behavior pack 2025",
+    "host_name": "www.youtube.com",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]

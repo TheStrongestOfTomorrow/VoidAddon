@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://www.minecraft.net/en-us/article/minecraft-26-0-bedrock-changelog",
+    "name": "Minecraft: Bedrock Edition 26.0 Changelog",
+    "snippet": "General. Added experimental toggle for Drop 1 of 2026 · Items. Name Tags are now craftable, using paper and any metal nugget · Baby Mobs. Updated ...",
+    "host_name": "www.minecraft.net",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.minecraft.net/en-us/article/minecraft-26-10-bedrock-changelog",
+    "name": "Minecraft 26.10 Bedrock Changelog",
+    "snippet": "The information dropdown for Realm saves now displays the correct version format ... The new Rabbit models and textures are now version sliced.",
+    "host_name": "www.minecraft.net",
+    "rank": 1,
+    "date": "Mar 24, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=KWATWRToJmg",
+    "name": "EVERYTHING NEW in Minecraft Bedrock 26.0 Update - YouTube",
+    "snippet": "A complete breakdown of every change in the official Minecraft Bedrock Edition 26.0 update! Missing: addon format texture",
+    "host_name": "www.youtube.com",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://minecraft.wiki/w/Bedrock_Edition_26.3",
+    "name": "Bedrock Edition 26.3 - Minecraft Wiki",
+    "snippet": "26.3 is a hotfix to Bedrock Edition released on March 2, 2026, which fixes some bugs.[1] Missing: addon format",
+    "host_name": "minecraft.wiki",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.minecraft.net/it-it/article/minecraft-26-0-bedrock-changelog",
+    "name": "Minecraft: Bedrock Edition 26.0 Changelog",
+    "snippet": "Items. Name Tags are now craftable, using paper and any metal nugget · Baby Mobs. Updated the models and ...",
+    "host_name": "www.minecraft.net",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=uS5Qw3kwbxE",
+    "name": "How To Get Texture Packs for Minecraft Bedrock (2026) - YouTube",
+    "snippet": "Learn how download and install texture packs in Minecraft Bedrock Edition to start using any resource packs you want. Missing: 1.26.3 item changes",
+    "host_name": "www.youtube.com",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.curseforge.com/minecraft-bedrock/texture-packs/hold-my-items-bedrock",
+    "name": "Hold my items Bedrock - Minecraft Bedrock Texture Packs",
+    "snippet": "Hold My Item Bedrock is a texture pack for Minecraft Bedrock that improves how held items appear, making them more visible, detailed, and well-positioned in ...",
+    "host_name": "www.curseforge.com",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/minecraft/creator/documents/update1.26.10?view=minecraft-bedrock-stable",
+    "name": "Minecraft Bedrock 1.26.10 Update Notes for Creators - Microsoft Learn",
+    "snippet": "Geometry Rotation Fix. Fixed rotation for blocks in item frames that use \"minecraft:geometry.full_block\" for format_version >= 1.26.0 ...",
+    "host_name": "learn.microsoft.com",
+    "rank": 7,
+    "date": "Mar 24, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://wiki.bedrock.dev/guide/format-version",
+    "name": "Format Versions - Bedrock Wiki",
+    "snippet": "Format versions exist to version the Add-on system, and allow Minecraft to introduce new features into the add-on system, without breaking old Add-ons. Missing: 1.26.3 2026",
+    "host_name": "wiki.bedrock.dev",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=qBWUi_sdrwg",
+    "name": "Minecraft Patch 1.26.3 – New Bug Fix Update! 🛠️ - YouTube",
+    "snippet": "A new official hotfix patch has been released for Minecraft Bedrock Edition Patch 1.26.3 (26.3) 🛠️ This update focuses on stability ...",
+    "host_name": "www.youtube.com",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]

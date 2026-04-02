@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://wiki.bedrock.dev/guide/format-version",
+    "name": "Format Versions - Bedrock Wiki",
+    "snippet": "Format versions exist to version the Add-on system, and allow Minecraft to introduce new features into the add-on system, without breaking old Add-ons. Missing: 1.21.132",
+    "host_name": "wiki.bedrock.dev",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.minecraft.net/en-us/article/minecraft-1-21-130-bedrock-changelog",
+    "name": "Minecraft 1.21.130 Bedrock Changelog",
+    "snippet": "Today Mounts of Mayhem charges into Minecraft, bringing a new weapon to wield, mounts to tame, foes to face, and strategies to master!",
+    "host_name": "www.minecraft.net",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://minecraft.wiki/w/Bedrock_Edition_1.13.0/Development_versions",
+    "name": "Bedrock Edition 1.13.0/Development versions – Minecraft Wiki",
+    "snippet": "Global resource packs in Settings now update to the new chosen language. The throwing animation now plays when charging a trident with Riptide. Corrected ...",
+    "host_name": "minecraft.wiki",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://wiki.bedrock.dev/guide/download-packs",
+    "name": "Download Example Packs - Bedrock Wiki",
+    "snippet": "To install, simply unzip the behavior pack into the Minecraft folder: com.mojang\\development_behavior_packs or com.mojang\\development_*_packs , depending on ... Missing: 1.21.130 1.21.132 format_version",
+    "host_name": "wiki.bedrock.dev",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://minecraft.wiki/w/Bedrock_Edition_1.21.132",
+    "name": "Bedrock Edition 1.21.132 - Minecraft Wiki",
+    "snippet": "1.21.132 is a hotfix to Bedrock Edition released for most devices on January 8, 2026, and for PlayStation 5 on January 9, 2026, which addresses issues ... Missing: behavior manifest format_version",
+    "host_name": "minecraft.wiki",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.curseforge.com/minecraft-bedrock/texture-packs/days-at-the-origins/files/7558726",
+    "name": "days at the origins - 1.21.132 - Minecraft Bedrock Texture Packs",
+    "snippet": "1. This new version of the pack includes textures for blocks that have not been changed. Here are some blocks and items that have undergone ...",
+    "host_name": "www.curseforge.com",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://minecraft.wiki/w/Bedrock_Edition_1.21.120",
+    "name": "Bedrock Edition 1.21.120 - Minecraft Wiki",
+    "snippet": "1.21.120 is a minor update for Bedrock Edition released on October 28, 2025, which redesigns the pause menu and fixes bugs.[2][3]",
+    "host_name": "minecraft.wiki",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://minecraft.wiki/w/Bedrock_Edition_1.21.120/Development_versions",
+    "name": "Bedrock Edition 1.21.120/Development versions – Minecraft Wiki",
+    "snippet": "This is a list of Bedrock Edition 1.21.120 development versions.",
+    "host_name": "minecraft.wiki",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://minecraft.wiki/w/Bedrock_Edition_Preview_1.21.120.20",
+    "name": "Bedrock Edition Preview 1.21.120.20 - Minecraft Wiki",
+    "snippet": "Edition · Bedrock Edition. Release date, September 3, 2025. Server version, 1.21.120.20 · Editor version, 1.1.1. Build version, 36570833.",
+    "host_name": "minecraft.wiki",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://minecraft.wiki/w/Bedrock_Edition_1.21.130",
+    "name": "Bedrock Edition 1.21.130 - Minecraft Wiki",
+    "snippet": "1.21.130, the release of Mounts of Mayhem, is a game drop for Bedrock Edition released on December 9, 2025,[1][2][3] which adds the nautilus, nautilus armor ... Missing: manifest | Show results with: manifest",
+    "host_name": "minecraft.wiki",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]

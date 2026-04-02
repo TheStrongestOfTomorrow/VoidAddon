@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "void:void_helmet",
+      "item": { "void:void_helmet": "query.is_item_name_any('slot.armor.head') ? 1 : 0" },
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/models/armor/void_1" },
+      "geometry": { "default": "geometry.humanoid.armor.helmet" },
+      "render_controllers": ["controller.render.armor"]
+    }
+  }
+}
