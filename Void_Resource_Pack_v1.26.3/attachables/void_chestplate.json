@@ -5,7 +5,7 @@
       "identifier": "void:void_chestplate",
       "item": { "void:void_chestplate": "query.is_item_name_any('slot.armor.chest') ? 1 : 0" },
       "materials": { "default": "entity_alphatest" },
-      "textures": { "default": "textures/models/armor/void_1" },
+      "textures": { "default": "textures/models/armor/leather_layer_1" },
       "geometry": { "default": "geometry.humanoid.armor.chestplate" },
       "render_controllers": ["controller.render.armor"]
     }

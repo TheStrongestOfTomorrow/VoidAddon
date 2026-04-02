@@ -25,7 +25,7 @@
         "mid_material": "void:void_stone",
         "bottom_material": "minecraft:bedrock",
         "sea_floor_material": "minecraft:bedrock",
-        "foundation_material": "minecraft:deepslate",
+        "foundation_material": "minecraft:bedrock",
         "sea_material": "minecraft:air"
       },
       "minecraft:multi_noise": {

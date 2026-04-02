@@ -1,5 +1,5 @@
 {
-  "format_version": "1.26.10",
+  "format_version": "1.21.60",
   "minecraft:entity": {
     "description": {
       "identifier": "void:void_dragon",
@@ -57,12 +57,7 @@
         "priority": 10
       },
       "minecraft:type_family": {
-        "family": [
-          "void",
-          "monster",
-          "boss",
-          "ender_dragon"
-        ]
+        "family": ["void", "monster", "boss", "ender_dragon"]
       },
       "minecraft:physics": {
         "has_gravity": false,

@@ -5,7 +5,7 @@
       "identifier": "void:dragon_void_boots",
       "item": { "void:dragon_void_boots": "query.is_item_name_any('slot.armor.feet') ? 1 : 0" },
       "materials": { "default": "entity_alphatest" },
-      "textures": { "default": "textures/models/armor/dragon_void_1" },
+      "textures": { "default": "textures/models/armor/diamond_layer_1" },
       "geometry": { "default": "geometry.humanoid.armor.boots" },
       "render_controllers": ["controller.render.armor"]
     }

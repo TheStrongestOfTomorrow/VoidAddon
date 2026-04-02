@@ -1,4 +1,4 @@
-import { world, system, EquipmentSlot, EntityComponentTypes, ItemStack, EquipmentAccess, EntityDamageCause, EffectTypes, GameRules } from "@minecraft/server";
+import { world, system, EquipmentSlot, EntityComponentTypes, EffectTypes } from "@minecraft/server";
 
 // ===== VOID ADDON - MAIN BEHAVIOR SCRIPT (REWRITTEN) =====
 // Fixes: Portal activation, portal teleportation, rift proximity detection, smelting recipe
@@ -48,7 +48,7 @@ function getPlayerData(playerId) {
             // Void Compass
             lastCompassCheck: 0,
             // Void Totem
-            totemUsed: false
+            totemSaved: false
         });
     }
     return playerData.get(playerId);
@@ -161,69 +161,6 @@ function handlePortalActivation(player, block) {
     } catch (e) {
         console.error("Portal activation error: " + e);
     }
-}
-
-// ============================================================
-//  DIRECT TELEPORT via Void Igniter (no portal needed)
-//  Right-click any block with Igniter = instant teleport to/from Void
-// ============================================================
-
-function handleDirectTeleport(player) {
-    try {
-        const equipment = player.getComponent(EntityComponentTypes.Equippable);
-        if (!equipment) return;
-        const mainhand = equipment.getEquipment(EquipmentSlot.Mainhand);
-        if (!mainhand || mainhand.typeId !== "void:void_igniter") return;
-
-        const data = getPlayerData(player.id);
-
-        if (player.dimension.id === "void:void_dimension") {
-            // Teleport back to overworld
-            try {
-                const overworld = world.getDimension("overworld");
-                let spawnPos = data.overworldSpawnPos;
-                if (!spawnPos) {
-                    spawnPos = {
-                        x: Math.floor(player.getSpawnPoint()?.x ?? 0),
-                        y: Math.floor(player.getSpawnPoint()?.y ?? 100),
-                        z: Math.floor(player.getSpawnPoint()?.z ?? 0)
-                    };
-                }
-                if (spawnPos.y < 1) spawnPos.y = 100;
-
-                player.teleport(
-                    { x: spawnPos.x + 0.5, y: spawnPos.y + 0.5, z: spawnPos.z + 0.5 },
-                    { dimension: overworld }
-                );
-                player.sendMessage("§5§lYou have returned from the Void!");
-                data.fromOverworld = false;
-            } catch (e) {
-                player.sendMessage("§cFailed to return from the Void.");
-            }
-        } else {
-            // Teleport to Void Dimension
-            try {
-                const voidDim = world.getDimension("void:void_dimension");
-                const playerLoc = player.location;
-
-                // Save position for return
-                data.overworldSpawnPos = {
-                    x: Math.floor(playerLoc.x),
-                    y: Math.floor(playerLoc.y),
-                    z: Math.floor(playerLoc.z)
-                };
-                data.fromOverworld = true;
-
-                player.teleport(
-                    { x: 0.5, y: 100.5, z: 0.5 },
-                    { dimension: voidDim }
-                );
-                player.sendMessage("§5§lYou have entered the Void Dimension!");
-            } catch (e) {
-                player.sendMessage("§cFailed to enter the Void Dimension. Is the dimension loaded?");
-            }
-        }
-    } catch (e) {}
 }
 
 // ============================================================
@@ -375,6 +312,9 @@ function findAndApplyRiftEffects(dim, playerLoc, radius, player, protection, out
     const py = Math.floor(playerLoc.y);
     const pz = Math.floor(playerLoc.z);
 
+    // Collect all rift distances
+    const riftDistances = [];
+
     for (let dx = -radius; dx <= radius; dx++) {
         for (let dy = -radius; dy <= radius; dy++) {
             for (let dz = -radius; dz <= radius; dz++) {
@@ -386,14 +326,19 @@ function findAndApplyRiftEffects(dim, playerLoc, radius, player, protection, out
                 try {
                     const block = dim.getBlock({ x: px + dx, y: py + dy, z: pz + dz });
                     if (block && block.typeId === "void:void_rift") {
-                        applyRiftEffect(player, dist, protection);
-                        return; // Only apply the closest rift's effects per check
+                        riftDistances.push(dist);
                     }
                 } catch (e) {
                     continue; // Skip blocks that can't be read
                 }
             }
         }
+    }
+
+    // Apply effect for the closest rift only
+    if (riftDistances.length > 0) {
+        const minDist = Math.min(...riftDistances);
+        applyRiftEffect(player, minDist, protection);
     }
 }
 
@@ -607,7 +552,7 @@ function handleVoidCompass(player) {
             // Calculate direction (yaw)
             const dx = nearestRift.x - playerLoc.x;
             const dz = nearestRift.z - playerLoc.z;
-            const yaw = Math.atan2(-dx, dz) * (180 / Math.PI);
+            let yaw = Math.atan2(-dx, dz) * (180 / Math.PI);
             if (yaw < 0) yaw += 360;
 
             // Direction name
@@ -677,7 +622,7 @@ function handleVoidWalkerSpawning(player) {
                 // Check if spawn location is valid (not in a block)
                 const groundBlock = dim.getBlock(spawnPos);
                 const airBlock = dim.getBlock({ x: spawnX, y: spawnY + 1, z: spawnZ });
-                if (groundBlock && airBlock) {
+                if (groundBlock && airBlock && groundBlock.typeId !== "minecraft:air" && groundBlock.typeId !== "minecraft:void_air" && airBlock.typeId === "minecraft:air") {
                     dim.spawnEntity("void:void_walker", { x: spawnX + 0.5, y: spawnY + 1, z: spawnZ + 0.5 });
                 }
             } catch (e) {
@@ -711,6 +656,19 @@ function handleJetpackFlight(player) {
 
         if (hasHelmet && hasChest && hasLegs && hasBoots) {
             // Full set equipped!
+            // Jetpack activation: sneak + jump/in-air with full armor and no cooldown
+            if (!data.isFlying && data.flightCooldown === 0) {
+                try {
+                    const isSneaking = player.isSneaking;
+                    const isInAir = !player.isOnGround;
+                    if (isSneaking && isInAir) {
+                        data.isFlying = true;
+                        data.flightTimeRemaining = JETPACK_FLIGHT_DURATION;
+                        player.sendMessage("§5§lJetpack activated!");
+                    }
+                } catch (e) {}
+            }
+
             if (data.isFlying) {
                 data.flightTimeRemaining--;
                 // Keep player flying (creative-like)
@@ -940,6 +898,7 @@ function spawnVoidRift(player) {
 // ============================================================
 
 function handleAltarActivation(player, block) {
+    try {
     const data = getPlayerData(player.id);
 
     // Check player has Gauntlet of the Fallen in offhand
@@ -1022,6 +981,10 @@ function handleAltarActivation(player, block) {
             world.sendMessage("§cFailed to summon the Void Dragon.");
         }
     }, 100);
+    } catch (e) {
+        console.error("Altar activation error: " + e);
+        player?.sendMessage("§cFailed to activate the altar.");
+    }
 }
 
 // ============================================================
@@ -1202,23 +1165,18 @@ try {
         } catch (e) {}
     });
 
-    // Block interact (Altar activation + Portal Frame activation + Direct teleport)
+    // Block interact (Altar activation + Portal Frame activation)
     world.afterEvents.playerInteractWithBlock.subscribe((event) => {
         try {
             // Altar activation
             if (event.block.typeId === "void:void_dragon_altar") {
                 handleAltarActivation(event.player, event.block);
-                return;
             }
 
             // Portal activation with Void Igniter on Portal Frame
             if (event.block.typeId === "void:void_portal_frame") {
                 handlePortalActivation(event.player, event.block);
-                return;
             }
-
-            // Direct teleport: Igniter on any other block = teleport to/from Void
-            handleDirectTeleport(event.player);
         } catch (e) {}
     });
 

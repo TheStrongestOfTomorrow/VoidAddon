@@ -1,0 +1,16 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "void:void_walker",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/void_walker" },
+      "geometry": { "default": "geometry.zombie.v1.8" },
+      "render_controllers": ["controller.render.default"],
+      "spawn_egg": {
+        "base_color": "#2D004F",
+        "overlay_color": "#8B00FF"
+      }
+    }
+  }
+}

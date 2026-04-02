@@ -1,5 +1,5 @@
 {
-  "format_version": "1.26.10",
+  "format_version": "1.21.30",
   "minecraft:item": {
     "description": {
       "identifier": "void:dragons_heart",

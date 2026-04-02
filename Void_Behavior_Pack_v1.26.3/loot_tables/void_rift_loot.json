@@ -1,4 +1,5 @@
 {
+  "format_version": "1.20.50",
   "pools": [
     {
       "rolls": 1,
@@ -7,10 +8,7 @@
           "type": "item",
           "name": "void:void_block",
           "weight": 100,
-          "count": {
-            "min": 3,
-            "max": 5
-          }
+          "count": { "min": 3, "max": 5 }
         }
       ]
     },
@@ -21,10 +19,7 @@
           "type": "item",
           "name": "void:void_dust",
           "weight": 100,
-          "count": {
-            "min": 2,
-            "max": 4
-          }
+          "count": { "min": 2, "max": 4 }
         }
       ]
     },
@@ -35,10 +30,7 @@
           "type": "item",
           "name": "void:void_nugget",
           "weight": 100,
-          "count": {
-            "min": 4,
-            "max": 8
-          }
+          "count": { "min": 4, "max": 8 }
         }
       ]
     },
@@ -49,10 +41,7 @@
           "type": "item",
           "name": "void:void_crystal",
           "weight": 50,
-          "count": {
-            "min": 1,
-            "max": 2
-          }
+          "count": { "min": 1, "max": 2 }
         },
         {
           "type": "item",

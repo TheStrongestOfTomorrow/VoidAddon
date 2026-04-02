@@ -1,31 +1,23 @@
 {
-  "format_version": "1.26.10",
-  "minecraft:recipe_shaped": {
-    "description": {
-      "identifier": "void:recipe_void_totem"
-    },
-    "tags": [
-      "crafting_table"
-    ],
-    "pattern": [
-      "VDV",
-      "DID",
-      "VDV"
-    ],
-    "key": {
-      "V": {
-        "item": "void:void_dust"
-      },
-      "D": {
-        "item": "void:void_gem"
-      },
-      "I": {
-        "item": "void:void_ingot"
-      }
-    },
-    "result": {
-      "item": "void:void_totem",
-      "count": 1
+    "format_version": "1.21.50",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "void:recipe_void_totem"
+        },
+        "tags": ["crafting_table"],
+        "pattern": [
+            "VDV",
+            "DID",
+            "VDV"
+        ],
+        "key": {
+            "V": { "item": "void:void_dust" },
+            "D": { "item": "void:void_gem" },
+            "I": { "item": "void:void_ingot" }
+        },
+        "result": {
+            "item": "void:void_totem",
+            "count": 1
+        }
     }
-  }
 }

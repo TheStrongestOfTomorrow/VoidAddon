@@ -1,5 +1,5 @@
 {
-  "format_version": "1.26.10",
+  "format_version": "1.20.50",
   "minecraft:block": {
     "description": {
       "identifier": "void:void_ore",
@@ -27,11 +27,7 @@
       },
       "minecraft:geometry": "minecraft:geometry.full_block",
       "minecraft:transformation": {
-        "rotation": [
-          0,
-          0,
-          0
-        ]
+        "rotation": [0, 0, 0]
       }
     }
   }

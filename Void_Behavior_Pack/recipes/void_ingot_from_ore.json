@@ -3,7 +3,7 @@
   "minecraft:recipe_shapeless": {
     "description": { "identifier": "void:recipe_ingot_from_ore" },
     "tags": ["crafting_table"],
-    "ingredients": [{ "item": "minecraft:raw_gold" }],
+    "ingredients": [{ "item": "void:void_ore" }],
     "result": { "item": "void:void_ingot", "count": 1 }
   }
 }

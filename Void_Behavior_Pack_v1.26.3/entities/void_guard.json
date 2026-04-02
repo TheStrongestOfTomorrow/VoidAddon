@@ -1,5 +1,5 @@
 {
-  "format_version": "1.26.10",
+  "format_version": "1.21.60",
   "minecraft:entity": {
     "description": {
       "identifier": "void:void_guard",
@@ -76,11 +76,7 @@
         "speed_multiplier": 0.6
       },
       "minecraft:type_family": {
-        "family": [
-          "void",
-          "passive",
-          "tameable"
-        ]
+        "family": ["void", "passive", "tameable"]
       },
       "minecraft:tameable": {
         "probability": 1.0,

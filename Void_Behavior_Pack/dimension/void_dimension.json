@@ -13,7 +13,8 @@
       "minecraft:generation_rules": {
         "monster_spawn_block_light_limit": 0,
         "monster_spawn_light_level": 7
-      }
+      },
+      "minecraft:fixed_biome": "void:void_wastelands"
     }
   }
 }

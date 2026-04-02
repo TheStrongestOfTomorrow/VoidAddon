@@ -5,7 +5,7 @@
       "identifier": "void:dragon_void_leggings",
       "item": { "void:dragon_void_leggings": "query.is_item_name_any('slot.armor.legs') ? 1 : 0" },
       "materials": { "default": "entity_alphatest" },
-      "textures": { "default": "textures/models/armor/dragon_void_2" },
+      "textures": { "default": "textures/models/armor/diamond_layer_2" },
       "geometry": { "default": "geometry.humanoid.armor.leggings" },
       "render_controllers": ["controller.render.armor"]
     }
