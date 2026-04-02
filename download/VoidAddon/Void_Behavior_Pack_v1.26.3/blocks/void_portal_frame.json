@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:block": {
+    "description": {
+      "identifier": "void:void_portal_frame",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 10
+      },
+      "minecraft:loot": "loot_tables/void_portal_frame_loot.json",
+      "minecraft:light_emission": 3,
+      "minecraft:map_color": "#1A0033",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "void_portal_frame",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:geometry": "minecraft:geometry.full_block"
+    }
+  }
+}

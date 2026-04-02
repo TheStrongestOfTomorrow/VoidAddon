@@ -24,6 +24,9 @@
     },
     "void_rift": {
       "textures": "textures/blocks/void_rift"
+    },
+    "void_portal_frame": {
+      "textures": "textures/blocks/void_portal_frame"
     }
   }
 }

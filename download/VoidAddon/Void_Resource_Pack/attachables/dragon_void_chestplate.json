@@ -5,7 +5,7 @@
       "identifier": "void:dragon_void_chestplate",
       "item": { "void:dragon_void_chestplate": "query.is_item_name_any('slot.armor.chest') ? 1 : 0" },
       "materials": { "default": "entity_alphatest" },
-      "textures": { "default": "textures/models/armor/dragon_void_1" },
+      "textures": { "default": "textures/models/armor/diamond" },
       "geometry": { "default": "geometry.humanoid.armor.chestplate" },
       "render_controllers": ["controller.render.armor"]
     }

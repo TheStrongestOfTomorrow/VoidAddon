@@ -35,5 +35,7 @@
   "textures/items/dragon_void_helmet.png",
   "textures/items/dragon_void_chestplate.png",
   "textures/items/dragon_void_leggings.png",
-  "textures/items/dragon_void_boots.png"
+  "textures/items/dragon_void_boots.png",
+  "textures/blocks/void_portal_frame.png",
+  "textures/entity/void_dragon.png"
 ]

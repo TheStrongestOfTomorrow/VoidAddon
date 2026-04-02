@@ -12,6 +12,9 @@
       "minecraft:icon": "void_portal_frame",
       "minecraft:display_name": {
         "value": "Void Portal Frame"
+      },
+      "minecraft:block_placer": {
+        "block": "void:void_portal_frame"
       }
     }
   }

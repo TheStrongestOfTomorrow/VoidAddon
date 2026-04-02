@@ -1,4 +1,4 @@
-import { world, system, EquipmentSlot, EntityComponentTypes, ItemStack, EquipmentAccess, EntityDamageCause, EffectTypes, GameRules } from "@minecraft/server";
+import { world, system, EquipmentSlot, EntityComponentTypes, EffectTypes } from "@minecraft/server";
 
 // ===== VOID ADDON - MAIN BEHAVIOR SCRIPT =====
 
@@ -37,13 +37,33 @@ function checkVoidRiftProximity(player) {
     const dim = player.dimension;
 
     try {
-        // Find nearby void rift blocks
-        const playersLoc = player.location;
-        const nearbyRifts = dim.getEntities({
-            location: playersLoc,
-            maxDistance: VOID_RIFT_PULL_RADIUS + 2,
-            type: "void:void_rift"  // This checks for blocks with this type nearby
-        });
+        // Find nearby void rift blocks by scanning nearby blocks
+        // (void_rift is a block, not an entity, so we can't use getEntities)
+        const px = Math.floor(player.location.x);
+        const py = Math.floor(player.location.y);
+        const pz = Math.floor(player.location.z);
+        const scanRadius = VOID_RIFT_PULL_RADIUS;
+
+        const nearbyRifts = [];
+        for (let dx = -scanRadius; dx <= scanRadius; dx++) {
+            for (let dy = -scanRadius; dy <= scanRadius; dy++) {
+                for (let dz = -scanRadius; dz <= scanRadius; dz++) {
+                    // Fast distance check using squared distance to skip early
+                    const distSq = dx * dx + dy * dy + dz * dz;
+                    if (distSq > scanRadius * scanRadius) continue;
+                    try {
+                        const block = dim.getBlock({ x: px + dx, y: py + dy, z: pz + dz });
+                        if (block && block.typeId === "void:void_rift") {
+                            nearbyRifts.push({
+                                x: px + dx + 0.5,
+                                y: py + dy + 0.5,
+                                z: pz + dz + 0.5
+                            });
+                        }
+                    } catch (e) {}
+                }
+            }
+        }
 
         if (nearbyRifts.length === 0) return;
 
@@ -68,9 +88,9 @@ function checkVoidRiftProximity(player) {
         }
 
         for (const rift of nearbyRifts) {
-            const dx = playersLoc.x - rift.location.x;
-            const dy = playersLoc.y - rift.location.y;
-            const dz = playersLoc.z - rift.location.z;
+            const dx = player.location.x - rift.x;
+            const dy = player.location.y - rift.y;
+            const dz = player.location.z - rift.z;
             const distance = Math.sqrt(dx * dx + dy * dy + dz * dz);
 
             if (distance <= 2) {
@@ -161,6 +181,23 @@ function handleJetpackFlight(player) {
                 data.flightCooldown = JETPACK_COOLDOWN_DURATION;
                 player.sendMessage("§5§lJetpack depleted! Cooldown: 2 minutes.");
             }
+        } else if (data.flightCooldown <= 0) {
+            // Activate jetpack: sneak while in the air (not on ground)
+            try {
+                const blockBelow = player.dimension.getBlock({
+                    x: Math.floor(player.location.x),
+                    y: Math.floor(player.location.y) - 1,
+                    z: Math.floor(player.location.z)
+                });
+                const isOnGround = blockBelow && blockBelow.typeId !== "minecraft:air";
+
+                if (!isOnGround && player.isSneaking) {
+                    data.isFlying = true;
+                    data.flightTimeRemaining = JETPACK_FLIGHT_DURATION;
+                    player.addEffect(EffectTypes.get("slow_falling"), 100, { amplifier: 0 });
+                    player.sendMessage("§5§lJetpack activated! Flight time: 60 seconds.");
+                }
+            } catch (e) {}
         }
 
         if (data.flightCooldown > 0) {
