@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.30",
+  "void:void_ore": {
+    "textures": "void_ore",
+    "sound": "stone"
+  },
+  "void:void_stone": {
+    "textures": "void_stone",
+    "sound": "stone"
+  },
+  "void:void_block": {
+    "textures": "void_block",
+    "sound": "metal"
+  },
+  "void:void_portal_block": {
+    "textures": "void_portal_block",
+    "sound": "portal"
+  },
+  "void:void_crystal_ore": {
+    "textures": "void_crystal_ore",
+    "sound": "stone"
+  },
+  "void:void_dragon_altar": {
+    "textures": "void_dragon_altar",
+    "sound": "stone"
+  },
+  "void:void_rift": {
+    "textures": "void_rift",
+    "sound": "glass"
+  }
+}

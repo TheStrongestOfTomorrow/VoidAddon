@@ -168,7 +168,7 @@ Void Walkers drop Void Dust and Void Nuggets, making them the primary renewable 
 | Version | File | Target MC Version | Size | Status |
 |---|---|---|---|---|
 | **v1.0.0** | `VoidAddon_v1.0.mcaddon` | Bedrock 1.21.132 | ~491 KB | ✅ Stable |
-| **v1.26.3** | `VoidAddon_v1.26.3.mcaddon` | Bedrock 1.26.3 (latest) | ~493 KB | ✅ Latest |
+| **v1.27.0** | `VoidAddon_v1.27.0.mcaddon` | Bedrock 1.21.3+ (latest) | ~493 KB | ✅ Latest |
 
 ### Java Edition
 
@@ -543,7 +543,7 @@ VoidAddon/
 │       └── void_items.json              # Item catalog manifest
 │
 ├── VoidAddon_v1.0.mcaddon              # Combined release (Bedrock 1.21.132)
-├── VoidAddon_v1.26.3.mcaddon           # Combined release (Bedrock 1.26.3)
+├── VoidAddon_v1.27.0.mcaddon           # Combined release (Bedrock 1.21.3+)
 ├── README.md                            # This file
 └── LICENSE                              # MIT License
 ```

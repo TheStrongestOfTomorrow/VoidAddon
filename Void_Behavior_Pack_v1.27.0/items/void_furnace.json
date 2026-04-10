@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "void:void_furnace",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:max_stack_size": 64,
+      "minecraft:icon": "void_furnace",
+      "minecraft:display_name": {
+        "value": "Void Furnace"
+      }
+    }
+  }
+}
