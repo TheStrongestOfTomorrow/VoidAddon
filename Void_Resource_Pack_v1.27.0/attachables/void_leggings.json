@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "void:void_leggings",
+      "item": { "void:void_leggings": "query.is_item_name_any('slot.armor.legs') ? 1 : 0" },
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/models/armor/leather_layer_2" },
+      "geometry": { "default": "geometry.humanoid.armor.leggings" },
+      "render_controllers": ["controller.render.armor"]
+    }
+  }
+}

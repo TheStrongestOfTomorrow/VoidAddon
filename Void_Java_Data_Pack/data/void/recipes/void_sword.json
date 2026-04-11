@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    " I ",
+    " S "
+  ],
+  "key": {
+    "I": { "item": "void:void_ingot" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": {
+    "item": "void:void_sword",
+    "count": 1
+  }
+}

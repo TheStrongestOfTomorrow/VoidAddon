@@ -1,0 +1,1 @@
+{"format_version":"1.21.50","minecraft:recipe_shaped":{"description":{"identifier":"void:recipe_void_block"},"tags":["crafting_table"],"pattern":["III","III","III"],"key":{"I":{"item":"void:void_ingot"}},"result":{"item":"void:void_block","count":1}}}

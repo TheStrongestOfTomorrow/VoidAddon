@@ -1,0 +1,22 @@
+{
+    "format_version": "1.21.50",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "void:recipe_void_compass"
+        },
+        "tags": ["crafting_table"],
+        "pattern": [
+            " I ",
+            "IGI",
+            " I "
+        ],
+        "key": {
+            "I": { "item": "void:void_ingot" },
+            "G": { "item": "void:void_gem" }
+        },
+        "result": {
+            "item": "void:void_compass",
+            "count": 1
+        }
+    }
+}

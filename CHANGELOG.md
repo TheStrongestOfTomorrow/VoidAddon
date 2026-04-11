@@ -9,6 +9,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v1.27.0] - 2026-04-03
+
+### Added
+- Java Edition port v1.0.0-JE (Data Pack + Resource Pack) for Java 1.21.1+
+- Updated manifest version to `[1, 27, 0]` for Bedrock 1.21.3+
+
+### Fixed
+- Fixed Void Totem logic (state variable mismatch `totemUsed` vs `totemSaved`)
+- Fixed Void Igniter consumption in Creative mode
+
 ### Planned
 - Java Edition 1.21.5 port (Data Pack + Resource Pack)
 - Additional Void structures in the dimension (temples, ruins)

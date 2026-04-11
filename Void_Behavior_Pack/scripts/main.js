@@ -135,6 +135,7 @@ function handlePortalActivation(player, block) {
         }
 
         if (filledCount > 0) {
+            if (player.getGameMode() !== "creative") {
             // Consume one Void Igniter
             const inv = player.getComponent(EntityComponentTypes.Inventory);
             if (inv) {
@@ -152,6 +153,7 @@ function handlePortalActivation(player, block) {
                         break;
                     }
                 }
+            }
             }
 
             player.sendMessage("§5§lThe Void Portal has been activated!");
@@ -451,7 +453,7 @@ function handleVoidTotem(event) {
         }, 1);
 
         // Track that a totem was used (we handle the actual save in playerSpawn)
-        data.totemUsed = true;
+        data.totemSaved = true;
 
         // Consume the totem
         const totem = container.getItem(totemSlot);

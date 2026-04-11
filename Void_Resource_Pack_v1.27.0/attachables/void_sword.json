@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "void:void_sword",
+      "item": { "void:void_sword": "query.is_item_name_any('slot.weapon.mainhand', 'slot.weapon.offhand') ? 1 : 0" },
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/items/void_sword" },
+      "geometry": { "default": "geometry.humanoid.hand" },
+      "render_controllers": ["controller.render.item"]
+    }
+  }
+}
